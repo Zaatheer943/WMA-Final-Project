@@ -2,6 +2,7 @@
   "name": "icst-hostel-in-out-management",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://zaatheer943.github.io/WMA-Final-Project",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
